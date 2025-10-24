@@ -1,5 +1,5 @@
 {
-  "name": "jira-mcp",
+  "name": "@iflow-mcp/jira-mcp",
   "version": "1.0.1",
   "main": "index.js",
   "scripts": {
@@ -15,7 +15,7 @@
   },
   "author": "Camden Clark",
   "license": "MIT",
-  "description": "",
+  "description": "JIRA MCP Server - enables LLMs to interact with JIRA through JQL search and issue retrieval",
   "type": "module",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4"
